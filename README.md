@@ -33,7 +33,15 @@ You can also define the database properties in application.properties.
 
 ## API Endpoints
 
-#### Create Client
+### List All Client
+
+**GET** /clientes`
+
+### List Contacts by Client
+
+**GET** /clientes/{clientId}/contatos
+
+### Create Client
 
 **POST** /clientes`
 **Request Body:**
@@ -44,15 +52,7 @@ You can also define the database properties in application.properties.
 }
 ```
 
-#### List All Client
-
-**GET** /clientes`
-
-#### List Contacts by Client
-
-**GET** /clientes/{clientId}/contatos
-
-#### Create Contact
+### Create Contact
 
 **POST** /contacts`
 **Request Body:**
